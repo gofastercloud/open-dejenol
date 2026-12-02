@@ -48,3 +48,5 @@ dist/
 /Play Mordor (native).bat
 /Run Browser.bat
 /tools/NameMap/names.tsv
+.agency/
+.worktrees/
